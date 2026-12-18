@@ -14,23 +14,9 @@ Always open to interesting collaborations, new challenges, and internship opport
 
 Let's connect on [LinkedIn](https://www.linkedin.com/in/css270208/).
 
-```math
-\boxed{\text{Correctness} \rightarrow \text{Efficiency} \rightarrow \text{Simplicity}}
-```
-
-## 🧠 Technical Interests
-
-```mermaid
-graph TD;
-    A[Computer Science] --> B[Algorithms and Problem Solving];
-    A --> C[Software Engineering];
-    A --> D[Computer Systems];
-    B --> E[Competitive Programming];
-    C --> F[Backend Development];
-    C --> G[System Design];
-    D --> H[Operating Systems];
-    D --> I[Computer Architecture];
-```
+$$
+\Large\boxed{\text{Correctness} \rightarrow \text{Efficiency} \rightarrow \text{Simplicity}}
+$$
 
 ## 💻 Tech Stack
 
