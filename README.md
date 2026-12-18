@@ -1,10 +1,11 @@
+
 # Hey, I'm Chandra Shekhar Singhal 👋
 
 I'm a Computer Science undergraduate at [IIIT Nagpur](https://iiitn.ac.in/) (CSE '29), interested in solving challenging problems, understanding how systems work, and building meaningful software.
 
 ### A little about me
 
-- **Competitive Programming:** 3★ on [CodeChef](https://www.codechef.com/) and Knight on [LeetCode](https://leetcode.com/u/CSS27/), with 750+ problems solved across platforms.
+- **Competitive Programming:** 3★ on [CodeChef](https://www.codechef.com/) and Knight on [LeetCode](https://leetcode.com/u/CSS27/), with **750+ problems solved across platforms**.
 - **Community:** Core Member of DotSlash (CP/DSA Club) and Google Developer Group at IIIT Nagpur.
 - **Technical Interests:** Software Engineering, Data Structures & Algorithms, and System Design.
 - **Currently:** Exploring new technologies and building practical software projects.
@@ -13,7 +14,25 @@ Always open to interesting collaborations, new challenges, and internship opport
 
 Let's connect on [LinkedIn](https://www.linkedin.com/in/css270208/).
 
-# 💻 Tech Stack:
+```math
+\boxed{\text{Correctness} \rightarrow \text{Efficiency} \rightarrow \text{Simplicity}}
+```
+
+## 🧠 Technical Interests
+
+```mermaid
+graph TD;
+    A[Computer Science] --> B[Algorithms and Problem Solving];
+    A --> C[Software Engineering];
+    A --> D[Computer Systems];
+    B --> E[Competitive Programming];
+    C --> F[Backend Development];
+    C --> G[System Design];
+    D --> H[Operating Systems];
+    D --> I[Computer Architecture];
+```
+
+## 💻 Tech Stack
 
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -35,8 +54,10 @@ Let's connect on [LinkedIn](https://www.linkedin.com/in/css270208/).
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
 
-# 📊 GitHub Stats:
+## 📊 GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=CSS270208&theme=aura&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=CSS270208&theme=aura&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api?username=CSS270208&theme=aura&hide_border=false&include_all_commits=false&count_private=false)
+
+![](https://streak-stats.demolab.com/?user=CSS270208&theme=aura&hide_border=false)
+
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=CSS270208&theme=aura&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
