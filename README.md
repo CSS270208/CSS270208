@@ -42,5 +42,3 @@ Let's connect on [LinkedIn](https://www.linkedin.com/in/css270208/).
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=CSS270208&theme=aura&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-
-[![](https://komarev.com/ghpvc/?username=CSS270208&icon=1&color=2)](https://visitcount.itsvg.in)
