@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hey, I'm Chandra Shekhar Singhal 👋
 
-<!--
-**CSS270208/CSS270208** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science undergraduate at IIIT Nagpur (CSE '29),
+interested in software engineering, problem-solving, and building
+practical software.
 
-Here are some ideas to get you started:
+I enjoy solving complex problems, exploring how systems work,
+and turning ideas into functional products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Technical Skills:** C++, Python, Java, DSA, OOP, Git
+- **Competitive Programming:** CodeChef 3★ | 350+ LeetCode problems
+- **Community:** CP/DSA Club & Google Developer Group Core Member
+- **Open Source:** GSSoC Contributor
+- **Currently Exploring:** Software Development & System Design
+
+Open to internship opportunities, open-source contributions,
+and meaningful collaborations.
+
+[LinkedIn](https://www.linkedin.com/in/css270208/) ·
+[LeetCode](https://leetcode.com/u/CSS27/)
