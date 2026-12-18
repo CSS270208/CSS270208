@@ -1,20 +1,15 @@
 ## Hey, I'm Chandra Shekhar Singhal 👋
 
-I'm a Computer Science undergraduate at IIIT Nagpur (CSE '29),
-interested in software engineering, problem-solving, and building
-practical software.
+I'm a Computer Science undergraduate at [IIIT Nagpur](https://iiitn.ac.in/) (CSE '29), interested in software engineering, problem-solving, and building real-world applications.
 
-I enjoy solving complex problems, exploring how systems work,
-and turning ideas into functional products.
+I work primarily with **C++, Python, Java, and Git**, with a strong foundation in Data Structures, Algorithms, and Object-Oriented Programming.
 
-- **Technical Skills:** C++, Python, Java, DSA, OOP, Git
-- **Competitive Programming:** CodeChef 3★ | 350+ LeetCode problems
-- **Community:** CP/DSA Club & Google Developer Group Core Member
-- **Open Source:** GSSoC Contributor
-- **Currently Exploring:** Software Development & System Design
+I'm a 3★ programmer on [CodeChef](https://www.codechef.com/) and have solved 350+ problems on [LeetCode](https://leetcode.com/u/CSS27/).
 
-Open to internship opportunities, open-source contributions,
-and meaningful collaborations.
+I'm also a Core Member of DotSlash (CP/DSA Club) and Google Developer Group at IIIT Nagpur.
 
-[LinkedIn](https://www.linkedin.com/in/css270208/) ·
-[LeetCode](https://leetcode.com/u/CSS27/)
+Currently exploring system design and software development.
+
+Open to internship opportunities and meaningful collaborations.
+
+Let's connect on [LinkedIn](https://www.linkedin.com/in/css270208/).
